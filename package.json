@@ -1,0 +1,29 @@
+{
+  "name": "dsh-delete-archived",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "删除全部归档", "en": "Delete All Archived" },
+    "icon": "delete",
+    "wants": [],
+    "contributes": {
+      "composer.actions": [
+        { "id": "delete-archived", "label": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete" }
+      ],
+      "panels": [
+        { "id": "delete-archived-panel", "title": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete", "placement": ["session.tab", "features"] }
+      ]
+    }
+  }
+}
