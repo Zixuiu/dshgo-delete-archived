@@ -1,6 +1,6 @@
 {
   "name": "dshgo-delete-archived",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": false,
   "type": "module",
   "main": "lib/index.js",
@@ -33,15 +33,37 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "删除全部归档", "en": "Delete All Archived" },
+    "title": {
+      "zh": "删除全部归档",
+      "en": "Delete All Archived"
+    },
     "icon": "delete",
     "wants": [],
     "contributes": {
       "composer.actions": [
-        { "id": "delete-archived", "label": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete" }
+        {
+          "id": "delete-archived",
+          "label": {
+            "zh": "删除全部归档",
+            "en": "Delete All"
+          },
+          "icon": "delete"
+        }
       ],
       "panels": [
-        { "id": "delete-archived-panel", "title": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete", "placement": ["session.tab", "features", "chat.panel", "plugin"] }
+        {
+          "id": "delete-archived-panel",
+          "title": {
+            "zh": "删除全部归档",
+            "en": "Delete All"
+          },
+          "icon": "delete",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
       ]
     }
   }
