@@ -1,10 +1,28 @@
 {
   "name": "dshgo-delete-archived",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "private": false,
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
+  "description": "DSH Go 原生插件：一次性清理所有已归档对话（两次确认，真实删除，失败如实报告）",
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dsh-plugin",
+    "archive",
+    "session",
+    "cleanup"
+  ],
+  "author": "Zixuiu",
+  "homepage": "https://github.com/Zixuiu/dshgo-delete-archived#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zixuiu/dshgo-delete-archived.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zixuiu/dshgo-delete-archived/issues"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -15,15 +33,37 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "删除全部归档", "en": "Delete All Archived" },
+    "title": {
+      "zh": "删除全部归档",
+      "en": "Delete All Archived"
+    },
     "icon": "delete",
     "wants": [],
     "contributes": {
       "composer.actions": [
-        { "id": "delete-archived", "label": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete" }
+        {
+          "id": "delete-archived",
+          "label": {
+            "zh": "删除全部归档",
+            "en": "Delete All"
+          },
+          "icon": "delete"
+        }
       ],
       "panels": [
-        { "id": "delete-archived-panel", "title": { "zh": "删除全部归档", "en": "Delete All" }, "icon": "delete", "placement": ["session.tab", "features"] }
+        {
+          "id": "delete-archived-panel",
+          "title": {
+            "zh": "删除全部归档",
+            "en": "Delete All"
+          },
+          "icon": "delete",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
       ]
     }
   }
